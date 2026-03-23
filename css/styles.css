@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    display:flex;
+    flex-direction: column;
+}
+
+header {
+    display: flex;
+    background-color: rgb(143, 143, 32);
+    align-items: center;
+    padding: 1rem;
+    justify-content: space-between;
+}
+.header-img, .header-img2 {
+    height: 250px;
+    width: 250px;
+    object-fit: cover;
+    padding: 10px;
+    border-radius: 20%;
+}
+
+main {
+    flex-grow: 1;
+    padding: 2rem;
+}
+
+footer {
+    border-top: 4px solid rgb(143, 143, 32);
+    padding: 20px;
+    background-color: gainsboro
+}
+
+nav {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 1rem;
+    text-align: center;
+    padding: 1rem;
+    text-decoration: none;
+    border-radius: 5px;
+}
+nav a:hover {
+    background-color: rgb(143, 143, 32);
+    color: black;
+}
+nav a {
+    color: blue;
+    font-weight: bold;
+    font-size: large;
+}
